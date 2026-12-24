@@ -2,6 +2,7 @@ import { businessSchema } from '../lib/site-metadata.mjs';
 import Navigation from './components/Navigation';
 import FleetGallery from './components/FleetGallery';
 import BusinessContact from './components/BusinessContact';
+import LocationMap from './components/LocationMap';
 import CompanyAbout from './components/CompanyAbout';
 import Director from './components/Director';
 import FAQ from './components/FAQ';
@@ -14,4 +15,4 @@ export default function Home(){return <><script type="application/ld+json" dange
 <section className="section" id="services"><div className="section-heading"><div><p className="eyebrow red">01 / WHAT WE DO</p><h2>The right materials.<br/>The muscle to move them.</h2></div><p>From the first load to the next phase,<br/>explore material supply and transport<br/>for your construction requirements.</p></div><div className="service-grid">{services.map(([t,d,s],i)=><a href="/contact" className="service" key={t}><div className="service-top"><span>0{i+1}</span><span>↗</span></div><MaterialPhoto name={t}/><h3>{t}</h3><p>{d}</p><small>{s}</small></a>)}</div></section>
 <FleetGallery/>
 <CompanyAbout/>
-<Director/><FAQ/><section className="section contact-section" id="contact"><div><p className="eyebrow red">LET’S GET TO WORK</p><h2>Contact us</h2><p className="contact-intro">Get in touch for construction materials, haulage and equipment enquiries.</p></div><BusinessContact/></section></main><footer><div className="footer-top"><a className="brand" href="/">SIXTUS<span>MOTORS<small>NIGERIA LIMITED</small></span><i>↗</i></a><p>HOME OF QUALITY TRUCKS<br/>& CONSTRUCTION MATERIALS</p><a href="/contact">Let’s build forward. ↗</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} SIXTUS MOTORS NIGERIA LIMITED</span><span>Owerri, Imo State, Nigeria · RC-1784631</span><a href="#">Back to top ↑</a></div></footer></>}
+<Director/><FAQ/><section className="section contact-section" id="contact"><div><p className="eyebrow red">LET’S GET TO WORK</p><h2>Contact us</h2><p className="contact-intro">Get in touch for construction materials, haulage and equipment enquiries.</p></div><BusinessContact/><LocationMap/></section></main><footer><div className="footer-top"><a className="brand" href="/">SIXTUS<span>MOTORS<small>NIGERIA LIMITED</small></span><i>↗</i></a><p>HOME OF QUALITY TRUCKS<br/>& CONSTRUCTION MATERIALS</p><a href="/contact">Let’s build forward. ↗</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} SIXTUS MOTORS NIGERIA LIMITED</span><span>Owerri, Imo State, Nigeria · RC-1784631</span><a href="#">Back to top ↑</a></div></footer></>}
