@@ -176,3 +176,24 @@ header .brand-logo{align-self:stretch;display:flex;align-items:center;flex-shrin
   object-fit: contain;
   background: #eeece5;
 }
+
+/* Materials yard photograph */
+.services-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  margin-bottom: 40px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #eeece5;
+}
+.services-image img {
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 620px) {
+  .services-image {
+    aspect-ratio: 4 / 3;
+    margin-bottom: 28px;
+  }
+}
