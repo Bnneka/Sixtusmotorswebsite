@@ -197,3 +197,123 @@ header .brand-logo{align-self:stretch;display:flex;align-items:center;flex-shrin
     margin-bottom: 28px;
   }
 }
+
+/* Direct contact links */
+.business-contact {
+  width: 100%;
+  max-width: 560px;
+  min-width: 0;
+  gap: 22px;
+}
+.customer-care .contact-call {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(100%, 270px);
+  min-height: 44px;
+  cursor: pointer;
+  transition: color .2s;
+}
+.contact-call svg {
+  flex-shrink: 0;
+}
+.customer-care .contact-call:hover {
+  color: #242424;
+}
+.contact-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.contact-links > li {
+  border-bottom: 1px solid var(--line);
+}
+.contact-method {
+  --contact-accent: var(--signal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 12px 18px 0;
+  min-height: 76px;
+  color: #242424;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.contact-method-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.contact-method-label {
+  font: 700 10px/1.6 'Courier New', monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--contact-accent);
+}
+.contact-method-value {
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  text-underline-offset: 4px;
+}
+.contact-method-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 32px;
+  height: 32px;
+  border: 1px solid var(--line);
+  color: var(--contact-accent);
+  transition: background .2s, border-color .2s, color .2s;
+}
+.contact-method-arrow svg {
+  transition: transform .2s;
+}
+.contact-method-whatsapp {
+  --contact-accent: #137b40;
+}
+.contact-method-facebook {
+  --contact-accent: #175dc4;
+}
+.contact-method-tiktok {
+  --contact-accent: #242424;
+}
+.contact-method:hover,
+.contact-method:focus-visible {
+  background: #eeece5;
+}
+.contact-method:hover .contact-method-value,
+.contact-method:focus-visible .contact-method-value {
+  text-decoration: underline;
+}
+.contact-method:hover .contact-method-arrow,
+.contact-method:focus-visible .contact-method-arrow {
+  background: var(--contact-accent);
+  border-color: var(--contact-accent);
+  color: white;
+}
+.contact-method:hover .contact-method-arrow svg {
+  transform: translate(2px, -2px);
+}
+.contact-method:focus-visible {
+  outline: 2px solid var(--contact-accent);
+  outline-offset: 4px;
+}
+.business-contact .contact-hours {
+  max-width: 360px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+@media (max-width: 620px) {
+  .contact-method {
+    gap: 14px;
+    padding-right: 8px;
+  }
+  .contact-method-value {
+    font-size: 13px;
+  }
+}
